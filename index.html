@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>One Page Website</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+      line-height:1.6;
+    }
+
+    nav{
+      background:#111;
+      color:#fff;
+      padding:15px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+    }
+
+    nav ul{
+      list-style:none;
+      display:flex;
+      gap:20px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+    }
+
+    .hero{
+      height:100vh;
+      background:linear-gradient(to right, #4f46e5, #7c3aed);
+      color:white;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero h1{
+      font-size:60px;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      font-size:20px;
+      max-width:700px;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:12px 24px;
+      background:white;
+      color:#4f46e5;
+      border-radius:5px;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    section{
+      padding:80px 40px;
+      text-align:center;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:20px;
+      margin-top:40px;
+    }
+
+    .card{
+      background:white;
+      padding:30px;
+      border-radius:10px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    footer{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    @media(max-width:768px){
+      .hero h1{
+        font-size:40px;
+      }
+
+      nav{
+        flex-direction:column;
+        gap:10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <h2>MySite</h2>
+
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero" id="home">
+    <h1>Build Your Dream Website</h1>
+    <p>
+      A clean modern one-page website template made with HTML and CSS.
+    </p>
+
+    <a href="#services" class="btn">Get Started</a>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Web Design</h3>
+        <p>
+          Modern and responsive website designs for all businesses.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Development</h3>
+        <p>
+          Fast and secure websites built using modern technologies.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>SEO</h3>
+        <p>
+          Improve your search rankings and grow your online presence.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+
+    <p style="max-width:700px; margin:20px auto;">
+      We create beautiful websites that help businesses grow online.
+      This is a simple one-page layout you can fully customize.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 MySite. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
